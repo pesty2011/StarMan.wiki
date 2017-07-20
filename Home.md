@@ -10,5 +10,5 @@ No skinning model in rendering.  Show the capsules in colors.  The capsules colo
 ### Note
 * Star-Man is created by primitives in the shape of capsule that constitutes a head, two arms and two legs.
  
-* using DirectX directly. 
+* using openGL on Windows 10 desktop 
 
