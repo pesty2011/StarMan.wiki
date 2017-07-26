@@ -5,3 +5,14 @@ This project has utilized several open source projects found on the web and leve
 
 [BVH Viewer](http://www.oshita-lab.org/software/bvh/index.html)
 
+# Books
+
+Programming Game AI by Example
+Mat Buckland
+
+Game Engine Architecture
+Jason Gregory
+
+Real-Time 3D Character Animation
+Nik Lever
+
