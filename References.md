@@ -7,15 +7,9 @@ This project has utilized several open source projects found on the web and leve
 
 # Books
 
-Programming Game AI by Example
+Programming Game AI by Example, written by Mat Buckland
 
-Mat Buckland
+Game Engine Architecture, written by Jason Gregory
 
-Game Engine Architecture
-
-Jason Gregory
-
-Real-Time 3D Character Animation
-
-Nik Lever
+Real-Time 3D Character Animation, written by Nik Lever
 
