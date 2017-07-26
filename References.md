@@ -1,4 +1,4 @@
-# References
+# Open Source Projects
 This project has utilized several open source projects found on the web and leverages the experience and experimentation of other interested engineers on the subject of animation.  Following are some of references used on the internet to help build out this project:
 
 [BVH File Loading](https://www.gamedev.net/articles/programming/general-and-gameplay-programming/bvh-file-loading-and-displaying-r3295)
